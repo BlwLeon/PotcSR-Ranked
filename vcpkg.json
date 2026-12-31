@@ -1,0 +1,6 @@
+{
+  "name": "potcsr",
+  "version": "0.1.0",
+  "dependencies": [{ "name": "imgui", "features": ["dx9-binding"] }, "minhook", "nlohmann-json"],
+  "builtin-baseline": "d3b6bd4f6f02689390053d2bbdd9ac47f35ecac0"
+}

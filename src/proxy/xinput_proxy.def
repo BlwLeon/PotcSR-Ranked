@@ -1,0 +1,9 @@
+LIBRARY XINPUT1_3
+EXPORTS
+  XInputGetState=ProxyGetState                                   @2
+  XInputSetState=ProxySetState                                   @3
+  XInputGetCapabilities=ProxyGetCapabilities                     @4
+  XInputEnable=ProxyEnable                                       @5
+  XInputGetDSoundAudioDeviceGuids=ProxyGetDSoundAudioDeviceGuids @6
+  XInputGetBatteryInformation=ProxyGetBatteryInformation         @7
+  XInputGetKeystroke=ProxyGetKeystroke                           @8

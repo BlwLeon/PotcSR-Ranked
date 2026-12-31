@@ -1,0 +1,13 @@
+name: build
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/Build.ps1
+        shell: pwsh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: XINPUT1_3
+          path: build/bin/XINPUT1_3.dll

@@ -1,0 +1,8 @@
+build/
+dist/
+.vs/
+
+# Nothing from the game belongs in here
+*.exe
+*.DAT
+*.dmp
