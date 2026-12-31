@@ -1,0 +1,44 @@
+name: Bug report
+description: Something crashed, froze or didn't work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Also what you did right before, and which level it was.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of the mod
+      description: PotcSR Ranked > Config > Settings, or the first line of the log.
+      placeholder: 0.6.1-beta
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Ranked match
+        - Room with friends
+        - Practice
+        - Menu
+        - Somewhere else
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Drag `potcsr.log` in here. You find it in `%LOCALAPPDATA%\PotcSR\1`.
+        Grab it before you start the game again, because it gets overwritten. If you already did, take `potcsr.prev.log`.
+        If the game crashed, there's also a `crash-*.dmp`. Tell me if you have one, but don't upload it here.
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: Other mods, a second monitor, a controller, screenshots, the log of the other player.
