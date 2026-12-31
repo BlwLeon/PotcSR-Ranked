@@ -15,6 +15,7 @@
 
 #include "config/config.h"
 #include "core/log.h"
+#include "game/display.h"
 #include "game/game.h"
 #include "game/pad.h"
 #include "game/sound.h"
@@ -116,13 +117,10 @@ void TickSounds() {
 }
 
 void BlinkInTaskBar() {
-  if (game::InFront()) return;
-  for (HWND window = nullptr; (window = FindWindowExW(nullptr, window, L"TTalesWindow", nullptr));) {
-    DWORD process = 0;
-    GetWindowThreadProcessId(window, &process);
-    FLASHWINFO flash{.cbSize = sizeof(flash), .hwnd = window, .dwFlags = FLASHW_TRAY | FLASHW_TIMERNOFG, .uCount = 10};
-    if (process == GetCurrentProcessId()) FlashWindowEx(&flash);
-  }
+  const HWND window = game::Window();
+  if (!window || game::InFront()) return;
+  FLASHWINFO flash{.cbSize = sizeof(flash), .hwnd = window, .dwFlags = FLASHW_TRAY | FLASHW_TIMERNOFG, .uCount = 10};
+  FlashWindowEx(&flash);
 }
 
 }  // namespace potcsr::ui

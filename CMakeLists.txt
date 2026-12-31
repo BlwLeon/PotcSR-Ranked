@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.25)
-project(potcsr VERSION 0.6.0 LANGUAGES CXX)
-set(POTCSR_VERSION_NAME "0.6.0-beta")  # what players see
+project(potcsr VERSION 0.6.1 LANGUAGES CXX)
+set(POTCSR_VERSION_NAME "0.6.1-beta")  # what players see
 
 set(POTCSR_REPOSITORY "BlwLeon/PotcSR-Ranked" CACHE STRING "owner/name on GitHub, where the mod looks for updates. Empty: it does not")
 

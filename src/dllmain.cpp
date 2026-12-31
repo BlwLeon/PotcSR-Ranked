@@ -5,6 +5,7 @@
 #include "core/log.h"
 #include "core/options.h"
 #include "core/sha256.h"
+#include "game/display.h"
 #include "game/blocks.h"
 #include "game/frame.h"
 #include "game/game.h"
@@ -45,6 +46,7 @@ void Tick() {
     log::Info("language of the game: {}", game::Language());
   }
   game::KeepRunningInBackground();
+  game::TickDisplay();
   game::AllowSkippingFilms();
   game::Watch();
   game::WatchMenus();
